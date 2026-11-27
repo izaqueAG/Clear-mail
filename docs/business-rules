@@ -1,0 +1,22 @@
+# Regras de Negócio
+
+## 1. Visão Geral
+
+Este documento consolida as políticas e regras de classificação de e-mails aplicadas pela automação.
+
+## 2. Catálogo de Regras de Negócio
+
+### RN-001 — Categorização de Mensagens
+- **Descrição:** Cada e-mail analisado deve ser enquadrado em categorias. Sugestoes: Marketing, plataforma de cursos, plataforma de empregos, spam e
+
+  **Possível Fraude:** Tentativas de phishing, roubo de credenciais, boletos falsos ou falsificação de identidade (spoofing).
+
+### RN-002 — Identificação de Possível Fraude
+- **Descrição:** Uma mensagem deve ser sinalizada como **Possível Fraude** se apresentar ao menos um dos critérios:
+  - Divergência entre o domínio do remetente visível e o cabeçalho real (`Return-Path`).
+  - Solicitação urgente de pagamentos, confirmação de senhas ou download de anexos suspeitos.
+  - Links encurtados que direcionam para domínios não oficiais.
+
+### RN-003 — Recomendação de Bloqueio por Domínio
+- **Descrição:** O sistema deve recomendar a inclusão de um domínio na lista de bloqueio no relatório final quando:
+  - O domínio possuir no mínimo [A DEFINIR] mensagens classificadas como **Spam** ou **Possível Fraude** no período analisado.
