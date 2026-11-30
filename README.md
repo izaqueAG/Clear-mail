@@ -17,6 +17,9 @@ Analisar a caixa de entrada e subpastas de e-mail, classificando as mensagens po
 ## Tecnologias
 
 - **Orquestração de Automação:** n8n (execução local).
+- Docker
+- Ollama
+- Postgres
 - **Protocolo de E-mail:** IMAP / OAuth2 [A DEFINIR].
 - **Motor de Inteligência Artificial:** Provedor LLM [A DEFINIR].
 - **Formato de Saída:** Relatórios sintéticos em Markdown / JSON.
@@ -34,6 +37,30 @@ Analisar a caixa de entrada e subpastas de e-mail, classificando as mensagens po
 - [Regras de Negócio](docs/business-rules.md)
 - [Roadmap de Desenvolvimento](docs/roadmap.md)
 - [Estratégia de Testes](docs/tests.md)
+
+
+# Estrutura do projeto
+
+.smartmail-analyzer/
+│
+├── README.md
+├── .gitignore
+├── .env
+├── .env.example
+├── docker-compose.yml
+│
+├── docs/
+│   ├── requirements.md
+│   ├── business-rules.md
+│   ├── roadmap.md
+│   └── architecture.md
+│
+├── workflows/
+├── database/
+├── prompts/
+├── reports/
+└── tests/
+
 
 ## Status do Projeto
 
